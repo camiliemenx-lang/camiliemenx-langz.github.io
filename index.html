@@ -1,0 +1,1381 @@
+
+<!-- ======================================================
+     PROYECTO: TERRANOV4 - HUERTAS URBANAS
+     ARCHIVO: index.html
+     DESCRIPCIÓN: ESTRUCTURA PRINCIPAL COMPLETA Y PROFESIONAL
+====================================================== -->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- ================= META CONFIGURACIÓN ================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terranov4 | Huertas Urbanas</title>
+
+    <!-- ================= FAVICON ================= -->
+    <link rel="icon" href="IMAGENES/1.png" type="image/png">
+
+    <!-- ================= GOOGLE FONTS ================= -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- ================= ICONOS (FONT AWESOME) ================= -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- ================= CSS PRINCIPAL ================= -->
+    <link rel="stylesheet" href="Pagina_web.css">
+</head>
+
+<body>
+
+    <!-- ======================================================
+         HEADER SUPERIOR
+    ====================================================== -->
+    <header class="top-header">
+        <div class="logo-container">
+            <img src="IMAGENES/1.png" alt="Logo Terranov4">
+            <h1>Terranov4</h1>
+        </div>
+
+        <p class="tagline">Cultiva tu propio alimento desde casa 🌱</p>
+
+ <div class="header-icons">
+
+    <!-- FACEBOOK -->
+    <a href="https://facebook.com" target="_blank">
+        <i class="fab fa-facebook"></i>
+    </a>
+
+    <!-- INSTAGRAM -->
+    <a href="https://www.instagram.com/terranov4.ecolife?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/573202734026" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</div>
+    </header>
+
+    <!-- ======================================================
+         NAVBAR (MENÚ PRINCIPAL)
+    ====================================================== -->
+    
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="#hero">Inicio</a></li>
+            <li><a href="#about">Sobre Nosotros</a></li>
+            <li><a href="#products">Productos</a></li>
+            
+            <li><a href="#contact">Contacto</a></li>
+            
+        </ul>
+
+        <!-- BUSCADOR 
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Buscar kits...">
+            <i class="fas fa-search"></i>
+        </div> -->
+
+        <!-- CARRITO -->
+        <div class="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <!-- ======================================================
+     HERO SECTION (PORTADA PRO)
+====================================================== -->
+<section id="hero" class="hero">
+
+    <!-- FIGURAS NATURALES -->
+    <div class="leaf leaf-1"></div>
+    <div class="leaf leaf-2"></div>
+    <div class="leaf leaf-3"></div>
+
+    <div class="hero-overlay">
+        <h2>Pequeños Kits, Grades Raises 🌱</h2>
+        <p>Vida, color y naturaleza en cada rincón de tu casa</p>
+
+<!--        <div class="hero-buttons">
+            <button class="btn-primary">Ver Kits</button>
+            <button class="btn-secondary">Comprar Ahora</button>
+        </div>
+    </div>-->
+
+    <!-- WAVE DECORATIVA -->
+    <div class="wave"></div>
+
+</section>
+
+<!-- ======================================================
+     CARRUSEL SIMPLE PRO
+====================================================== -->
+<section class="carousel-section">
+
+    <h2>🌿 Inspírate con Terranov4</h2>
+
+    <div class="carousel-container">
+
+        <div class="carousel-track">
+
+            <img src="IMAGENES/12.jpeg" class="carousel-slide">
+            <!--<img src="" class="carousel-slide">
+            <img src="" class="carousel-slide">-->
+
+        </div>
+
+        <!-- BOTONES -->
+        <button class="carousel-btn prev">❮</button>
+        <button class="carousel-btn next">❯</button>
+
+    </div>
+
+</section>
+
+<!-- ======================================================
+     PRESENTACIÓN (GOOGLE SLIDES PRO)
+====================================================== -->
+<section class="ppt-section">
+
+    <h2>📊 Conoce nuestro proyecto</h2>
+    <p class="ppt-subtitle">
+        Explora cómo Terranov4 transforma espacios urbanos en vida 🌱
+    </p>
+
+    <div class="ppt-wrapper">
+
+        <!-- EFECTO DECORATIVO -->
+        <div class="ppt-glow"></div>
+
+        <!-- IFRAME PRESENTACIÓN -->
+        <iframe 
+            src="https://docs.google.com/presentation/d/1WW2sbgYxquD49O5ELuv0wT9ceCKLpayd/edit?usp=drive_link&ouid=106197943798317683676&rtpof=true&sd=true"
+            frameborder="0"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     EL ARBOL
+====================================================== -->
+<section class="arbol-didactico-section" style="padding: 60px 20px; background: #f9f9f9; text-align: center;">
+    <h2 style="color: #2e7d32; margin-bottom: 30px;">🌱 Mira cómo crece tu impacto</h2>
+    
+    <div class="contenedor-arbol-interactivo">
+        <div class="visual-sky">
+            <svg viewBox="0 0 200 200" id="svg-arbol-principal" style="width: 100%; height: 350px;">
+                <rect x="0" y="180" width="200" height="20" fill="#8D6E63" />
+                <circle id="p-semilla" cx="100" y="185" r="3" fill="#6D4C41" opacity="0" />
+                <g id="p-raices" opacity="0">
+                    <path d="M100 185 Q 95 190, 90 195 M100 185 Q 105 192, 110 198" stroke="#5D4037" stroke-width="1" fill="none"/>
+                </g>
+                <path id="p-tallo" d="M100 185 L100 170" stroke="#4CAF50" stroke-width="2" fill="none" opacity="0" />
+                <rect id="p-tronco" x="96" y="110" width="8" height="75" fill="#795548" opacity="0" />
+                <g id="p-hojas" opacity="0">
+                    <circle cx="90" cy="110" r="20" fill="#4CAF50" />
+                    <circle cx="110" cy="105" r="22" fill="#43A047" />
+                    <circle cx="100" cy="90" r="25" fill="#2E7D32" />
+                </g>
+                <g id="p-frutos" opacity="0">
+                    <circle cx="95" cy="115" r="3" fill="#f44336" />
+                    <circle cx="115" cy="95" r="3" fill="#f44336" />
+                    <circle cx="100" cy="80" r="3" fill="#f44336" />
+                </g>
+            </svg>
+        </div>
+
+        <div class="info-arbol" style="background: white; padding: 25px; border-radius: 0 0 20px 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+            <h3 id="txt-etapa-titulo" style="color: #21a37a;">¿Listo para plantar?</h3>
+            <p id="txt-etapa-desc" style="color: #666; min-height: 50px;">Haz clic en el botón para descubrir cómo nace un árbol con Terranov4.</p>
+            
+            <button id="btn-avanzar-arbol" style="background: #21a37a; color: white; border: none; padding: 12px 25px; border-radius: 50px; cursor: pointer; font-weight: bold; margin-top: 15px;">
+                🌱 Siguiente Fase
+            </button>
+        </div>
+    </div>
+</section>
+
+<style>
+    .contenedor-arbol-interactivo {
+        max-width: 500px;
+        margin: 0 auto;
+        border-radius: 20px;
+        overflow: hidden;
+        border: 2px solid #e0e0e0;
+    }
+    .visual-sky {
+        background: linear-gradient(#e3f2fd, #bbdefb);
+        position: relative;
+    }
+    /* Animación de aparición suave */
+    .show-part {
+        opacity: 1 !important;
+        transition: opacity 0.8s ease-in-out;
+    }
+    #p-tronco.show-part {
+        animation: crecerTronco 1s ease-out forwards;
+        transform-origin: bottom;
+    }
+    @keyframes crecerTronco {
+        from { transform: scaleY(0); }
+        to { transform: scaleY(1); }
+    }
+</style>
+
+<script>
+    (function() {
+        const fases = [
+            { t: "La Semilla", d: "Todo comienza con una pequeña semilla llena de energía.", id: "p-semilla" },
+            { t: "Las Raíces", d: "Buscando agua y soporte para crecer firme.", id: "p-raices" },
+            { t: "El Primer Brote", d: "El tallo sale a la superficie buscando la luz del sol.", id: "p-tallo" },
+            { t: "El Tronco", d: "Se fortalece para convertirse en la columna vertebral del árbol.", id: "p-tronco" },
+            { t: "La Copa", d: "Las hojas capturan energía y purifican el aire.", id: "p-hojas" },
+            { t: "La Cosecha", d: "¡Frutos listos! El ciclo de la vida se ha completado.", id: "p-frutos" }
+        ];
+
+        let faseActual = -1;
+        const btn = document.getElementById('btn-avanzar-arbol');
+        const titulo = document.getElementById('txt-etapa-titulo');
+        const desc = document.getElementById('txt-etapa-desc');
+
+        btn.addEventListener('click', () => {
+            faseActual++;
+            if (faseActual < fases.length) {
+                const f = fases[faseActual];
+                titulo.innerText = f.t;
+                desc.innerText = f.d;
+                document.getElementById(f.id).classList.add('show-part');
+
+                if (faseActual === fases.length - 1) {
+                    btn.innerText = "✨ ¡Ciclo Completado!";
+                    btn.style.background = "#795548";
+                }
+            } else {
+                // Reiniciar si se desea
+                faseActual = -1;
+                fases.forEach(f => document.getElementById(f.id).classList.remove('show-part'));
+                btn.innerText = "🌱 Siguiente Fase";
+                btn.style.background = "#21a37a";
+                titulo.innerText = "¿Listo para plantar?";
+                desc.innerText = "Haz clic para descubrir el proceso.";
+            }
+        });
+    })();
+</script>
+
+ <!-- ======================================================
+     SOBRE LA EMPRESA PRO
+====================================================== -->
+<section id="about" class="about">
+
+    <div class="about-bg"></div>
+
+    <h2>🌿 Sobre Terranov4</h2>
+
+    <div class="about-content">
+        <p>
+            Transformamos espacios urbanos en ecosistemas vivos. Nuestros kits convierten cualquier hogar en una fuente de vida, utilizando materiales reciclados y promoviendo un estilo sostenible.
+        </p>
+    </div>
+
+  
+
+</section>
+
+<!-- ======================================================
+     PRODUCTOS PRO (EXPANDIBLES)
+====================================================== -->
+
+
+<section id="products" class="products">
+
+    <h2>🌱 Una Experiencia Unica</h2>
+
+    <div class="product-container">
+
+        <!-- ================== SEMILLA ================== -->
+        <div class="product-card">
+            <div class="product-glow"></div>
+
+            <img src="IMAGENES/2.png">
+
+            <h3>Plan Semilla</h3>
+
+            <!-- INFO CORTA -->
+            <p class="product-short">
+                Kit básico ideal para empezar 🌱
+            </p>
+
+            <span class="price">$15.000</span>
+            <button class="add-to-cart">Agregar</button>
+
+            <!-- INFO EXPANDIDA -->
+            <div class="product-extra">
+                <p><strong>KIT BÁSICO “Semilla”</strong></p>
+                <ul>
+                    <li>🪴 Mini matera biodegradable</li>
+                    <li>🌱 1 sobre de semillas</li>
+                    <li>🌎 Tierra abonada básica</li>
+                    <li>📖 Mini guía ecológica</li>
+                    <li>📱 QR educativo</li>
+                    <li>📦 Caja reciclable</li>
+                </ul>
+                <p><strong>Objetivo:</strong> Aprender a cultivar por primera vez.</p>
+            </div>
+        </div>
+
+        <!-- ================== RAIZ ================== -->
+        <div class="product-card">
+            <div class="product-glow"></div>
+
+            <img src="IMAGENES/3.png">
+
+            <h3>Plan Raiz</h3>
+
+            <p class="product-short">
+                Más espacio, más cultivo 🌿
+            </p>
+
+            <span class="price">$25.000</span>
+            <button class="add-to-cart">Agregar</button>
+
+            <div class="product-extra">
+                <p><strong>KIT MEDIO “Raíz”</strong></p>
+                <ul>
+                    <li>🧺 Matera reciclable</li>
+                    <li>🌱 2 tipos de semillas</li>
+                    <li>🌎 Tierra orgánica premium</li>
+                    <li>💧 Atomizador de riego</li>
+                    <li>📖 Guía ampliada</li>
+                    <li>📱 QR interactivo</li>
+                </ul>
+                <p><strong>Objetivo:</strong> Crear una huerta funcional en casa.</p>
+            </div>
+        </div>
+
+        <!-- ================== BOSQUE ================== -->
+        <div class="product-card">
+            <div class="product-glow"></div>
+
+            <img src="IMAGENES/4.png">
+
+            <h3>Plan Bosque</h3>
+
+            <p class="product-short">
+                Experiencia completa 🌳
+            </p>
+
+            <span class="price">$45.000</span>
+            <button class="add-to-cart">Agregar</button>
+
+            <div class="product-extra">
+                <p><strong>KIT ALTO “Bosque”</strong></p>
+                <ul>
+                    <li>🪴 Matera ecológica resistente</li>
+                    <li>🌱 3–4 variedades de semillas</li>
+                    <li>🌎 Tierra enriquecida</li>
+                    <li>💧 Sistema de riego</li>
+                    <li>🌿 Abono natural</li>
+                    <li>📖 Manual completo</li>
+                    <li>📱 Contenido exclusivo</li>
+                </ul>
+                <p><strong>Objetivo:</strong> Crear una huerta urbana real.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     PRODUCTOS PRO (EXPANDIBLES)
+====================================================== -->
+
+
+<section id="products" class="products">
+
+    <h2>🌱 Nuestros Kits</h2>
+
+    <div class="product-container">
+
+        <!-- ================== brote ================== -->
+        <div class="product-card">
+            <div class="product-glow"></div>
+
+            <img src="IMAGENES/13.png">
+
+            <h3>Plan Brote</h3>
+
+            <!-- INFO CORTA -->
+            <p class="product-short">
+                Comienza a cosechar 🌱
+            </p>
+
+            <span class="price">$22.000</span>
+            <button class="add-to-cart">Agregar</button>
+
+            <!-- INFO EXPANDIDA -->
+            <div class="product-extra">
+                <p><strong>KIT BÁSICO “Brote”</strong></p>
+                <ul>
+                    <li>🪴 Semillas Comestibles (Lechuga o tomate)</li>
+                    <li>🌱 Matera Reciclada</li>
+                    <li>🌎 Marcadores De Plantas</li>
+                    <li>📖 Calendario De Crecimiento</li>
+                    <li>📱 QR educativo</li>
+                    <li>📦 Caja reciclable</li>
+                </ul>
+                <p><strong>Objetivo:</strong> Aprender a cultivar Facil</p>
+            </div>
+        </div>
+
+        <!-- ================== Hoja ================== -->
+        <div class="product-card">
+            <div class="product-glow"></div>
+
+            <img src="IMAGENES/14.png">
+
+            <h3>Plan Hoja</h3>
+
+            <p class="product-short">
+                Bienestar 🌿
+            </p>
+
+            <span class="price">$30.000</span>
+            <button class="add-to-cart">Agregar</button>
+
+            <div class="product-extra">
+                <p><strong>KIT “Hoja”</strong></p>
+                <ul>
+                    <li>🧺 Planta Aromatica (Menta / Lavanda)</li>
+                    <li>🌱 Te Natural</li>
+                    <li>🌎 Vela Ecologica Pequeña</li>
+                    <li>📖 Tarjeta Motivacional</li>
+                    
+                    <li>📱 QR interactivo</li>
+                </ul>
+                <p><strong>Objetivo:</strong> Naturaleza Que Cuida Tu Mente</p>
+            </div>
+        </div>
+
+        <!-- ================== Selva ================== -->
+        <div class="product-card">
+            <div class="product-glow"></div>
+
+            <img src="IMAGENES/15.png">
+
+            <h3>Plan Selva</h3>
+
+            <p class="product-short">
+                Experiencia PREMIUM 🌳
+            </p>
+
+            <span class="price">$55.000</span>
+            <button class="add-to-cart">Agregar</button>
+
+            <div class="product-extra">
+                <p><strong>KIT ALTO “SELVA”</strong></p>
+                <ul>
+                    <li>🪴 Varias Plantas Complementarias</li>
+                    <li>🌱 Abono Premim Sintetizado</li>
+                    <li>🌎 Decoracion Natural</li>
+                    <li>💧 Luz LED Mini Para Plantas (Opcional Maqueta)</li>
+                    
+                    <li>📖 Guia Avanzada</li>
+                    <li>📱 Contenido exclusivo</li>
+                </ul>
+                <p><strong>Objetivo:</strong> Tu Propio Mundo Verde</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- ======================================================
+         CARRITO (MODAL)
+    ====================================================== -->
+<div id="cart-modal" class="cart-modal">
+    <div class="cart-content">
+        <h2>Carrito de Compras</h2>
+        
+        <ul id="cart-items">
+            </ul>
+        
+        <p style="font-weight: bold; font-size: 1.2rem; margin: 20px 0;">
+            Total: <span id="cart-total">$0</span>
+        </p>
+        
+        <button id="checkout-btn" class="btn-finalizar">
+            Finalizar compra
+        </button>
+    </div>
+</div>
+
+<style>
+    /* Estilos para que el botón se vea como en tu imagen */
+    .btn-finalizar {
+        background-color: #21a37a;
+        color: white;
+        padding: 15px 25px;
+        border: none;
+        border-radius: 10px;
+        font-size: 1.1rem;
+        font-weight: bold;
+        cursor: pointer;
+        width: 100%;
+        transition: background 0.3s ease;
+    }
+
+    .btn-finalizar:hover {
+        background-color: #1a8262;
+    }
+
+    .cart-content h2 {
+        color: #333;
+        margin-bottom: 20px;
+    }
+</style>
+
+<script>
+    (function() {
+        // Seleccionamos el botón de finalizar
+        const btnFinalizar = document.getElementById('checkout-btn');
+
+        btnFinalizar.addEventListener('click', function() {
+            // 1. TU NÚMERO DE WHATSAPP (Cámbialo aquí)
+            const miTelefono = "573202734026"; 
+
+            // 2. Capturamos los elementos actuales del carrito
+            const items = document.querySelectorAll('#cart-items li');
+            const totalTexto = document.getElementById('cart-total').innerText;
+
+            // 3. Validación: Si no hay nada, no enviamos nada
+            if (items.length === 0) {
+                alert("¡Tu carrito está vacío! Agrega algunos kits para continuar.");
+                return;
+            }
+
+            // 4. Construcción del mensaje
+            let mensajeWhatsApp = "¡Hola Terranov4! 🌱\n";
+            mensajeWhatsApp += "He revisado sus productos y quiero realizar este pedido:\n\n";
+            mensajeWhatsApp += "--------------------------\n";
+
+            items.forEach((item) => {
+                // Limpiamos el texto del producto (quitamos la X de eliminar si existe)
+                let nombreProducto = item.innerText.split('❌')[0].split('X')[0].trim();
+                mensajeWhatsApp += `✅ ${nombreProducto}\n`;
+            });
+
+            mensajeWhatsApp += "--------------------------\n";
+            mensajeWhatsApp += `\n💰 *TOTAL A PAGAR: ${totalTexto}*`;
+            mensajeWhatsApp += "\n\n¿Podrían confirmarme disponibilidad y medios de pago?";
+
+            // 5. Codificar y Enviar
+            const urlFinal = `https://wa.me/${miTelefono}?text=${encodeURIComponent(mensajeWhatsApp)}`;
+            
+            // Abrir en pestaña nueva
+            window.open(urlFinal, '_blank');
+        });
+    })();
+</script>
+
+
+
+    <!-- ======================================================
+         UBICACIÓN
+    ====================================================== -->
+    <section class="location">
+        <h2>Ubicación</h2>
+        <p>Operamos en Bogotá y alrededores</p>
+
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d273729.21372459223!2d-74.27261871105641!3d4.648278403596082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9bfd2da6cb29%3A0x239d635520a33914!2zQm9nb3TDoQ!5e1!3m2!1ses-419!2sco!4v1776718483894!5m2!1ses-419!2sco"
+            loading="lazy">
+        </iframe>
+    </section>
+
+    <!-- ======================================================
+         CONTACTO
+    ====================================================== -->
+    <section id="contact" class="contact">
+        <h2>FUNDADORES</h2>
+
+        <p><strong>Silvana Mercado</strong>
+            <p><strong>Nicolás prieto</strong>
+                <p><strong>Brayan Moreno</strong>
+                    <p><strong>Luisa Espinosa</strong>
+                         <p><strong>Michell Espinel</strong>
+        <p><strong>Teléfono:</strong> +57 320 2734026</p>
+        <p><strong>Email:</strong> contacto@terranov4.com</p>
+    </section>
+
+    <!-- ======================================================
+         CONTADOR DE CLICKS
+    ====================================================== -->
+<section class="challenge-section">
+    <div class="challenge-card">
+        <h3>🌱 Reto de Cosecha Colectiva</h3>
+        <p>Si llegamos a los <b>1,000 clics</b>, ¡desbloqueas un <b>Plan Semilla GRATIS</b> por cualquier compra!</p>
+        
+        <div class="counter-container">
+            <span id="click-counter">0</span>
+            <div class="progress-bar">
+                <div id="progress-fill" style="width: 0%"></div>
+            </div>
+            <small>Meta: 1,000 clics</small>
+        </div>
+
+        <button id="harvest-btn" class="harvest-button">
+            ✨ ¡Cosechar Energía! ✨
+        </button>
+
+        <div id="reward-message" style="display: none; margin-top: 20px; color: #2e7d32; font-weight: bold;">
+            🎉 ¡RETO COMPLETADO! 🎉<br>
+            Usa el código: <span style="background: #dcedc8; padding: 2px 5px; border-radius: 5px;">COSECHA1000</span>
+        </div>
+    </div>
+</section>
+
+<style>
+    .challenge-section {
+        padding: 40px 20px;
+        text-align: center;
+    }
+    .challenge-card {
+        background: white;
+        max-width: 400px;
+        margin: 0 auto;
+        padding: 30px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        border: 2px solid #dcedc8;
+    }
+    .counter-container {
+        margin: 20px 0;
+    }
+    #click-counter {
+        font-size: 3rem;
+        font-weight: bold;
+        color: #21a37a;
+        display: block;
+    }
+    .progress-bar {
+        background: #e0e0e0;
+        height: 12px;
+        border-radius: 10px;
+        margin: 10px 0;
+        overflow: hidden;
+    }
+    #progress-fill {
+        background: linear-gradient(90deg, #21a37a, #8bc34a);
+        height: 100%;
+        transition: width 0.3s ease;
+    }
+    .harvest-button {
+        background: #21a37a;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        font-size: 1.1rem;
+        border-radius: 50px;
+        cursor: pointer;
+        transition: transform 0.1s, background 0.3s;
+        box-shadow: 0 4px 15px rgba(33, 163, 122, 0.3);
+    }
+    .harvest-button:active {
+        transform: scale(0.95);
+    }
+    .harvest-button:hover {
+        background: #1a8262;
+    }
+</style>
+
+<script>
+    (function() {
+        let clicks = localStorage.getItem('totalClicks') || 0;
+        clicks = parseInt(clicks);
+        
+        const counterDisplay = document.getElementById('click-counter');
+        const progressFill = document.getElementById('progress-fill');
+        const btn = document.getElementById('harvest-btn');
+        const reward = document.getElementById('reward-message');
+
+        function updateUI() {
+            counterDisplay.innerText = clicks.toLocaleString();
+            let percentage = (clicks / 1000) * 100;
+            if (percentage > 100) percentage = 100;
+            progressFill.style.width = percentage + '%';
+
+            if (clicks >= 1000) {
+                reward.style.display = 'block';
+                btn.style.display = 'none';
+            }
+        }
+
+        btn.addEventListener('click', () => {
+            clicks += 1;
+            localStorage.setItem('totalClicks', clicks);
+            updateUI();
+
+            // Efecto visual extra al hacer clic
+            btn.style.transform = 'scale(0.9)';
+            setTimeout(() => btn.style.transform = 'scale(1)', 100);
+        });
+
+        // Carga inicial
+        updateUI();
+    })();
+</script>
+
+       <!-- ======================================================
+         INSIGNIAS DE IMPACTO ECOLOGICO
+    ====================================================== -->
+<style>
+    :root { --verde-t4: #21a37a; --verde-claro: #dcedc8; }
+    .extra-section { padding: 60px 20px; font-family: sans-serif; text-align: center; }
+    
+    /* 1. ESTILOS QUIZ */
+    .quiz-container { background: white; max-width: 500px; margin: 0 auto; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+    .quiz-option { display: block; width: 100%; padding: 12px; margin: 10px 0; border: 2px solid var(--verde-claro); border-radius: 10px; cursor: pointer; transition: 0.3s; }
+    .quiz-option:hover { background: var(--verde-claro); }
+
+    /* 2. ESTILOS LÍNEA DE TIEMPO */
+    .timeline { display: flex; justify-content: space-around; flex-wrap: wrap; margin-top: 40px; }
+    .time-step { flex: 1; min-width: 150px; padding: 20px; position: relative; }
+    .time-step i { font-size: 2rem; display: block; margin-bottom: 10px; }
+    .time-step::after { content: '→'; position: absolute; right: -10%; top: 40%; color: var(--verde-t4); font-size: 1.5rem; }
+    @media (max-width: 600px) { .time-step::after { display: none; } }
+
+    /* 3. ESTILOS CONTADOR ECOLÓGICO */
+    .impact-badge { background: var(--verde-t4); color: white; padding: 40px; border-radius: 100px 100px 0 0; margin-top: 50px; }
+    .num-impacto { font-size: 3.5rem; font-weight: bold; display: block; }
+</style>
+
+<section class="extra-section">
+    <h2>¿No sabes cuál elegir? 🤔</h2>
+    <div class="quiz-container" id="quiz-botanico">
+        <div id="pregunta-container">
+            <p id="texto-pregunta">¿Cuánto sol directo recibe tu espacio?</p>
+            <button class="quiz-option" onclick="responderQuiz('mucho')">☀️ Mucho sol (6+ horas)</button>
+            <button class="quiz-option" onclick="responderQuiz('poco')">☁️ Poco sol o sombra</button>
+        </div>
+        <div id="resultado-quiz" style="display:none;">
+            <h3>Tu match ideal es:</h3>
+            <h2 id="plan-recomendado" style="color: var(--verde-t4);"></h2>
+            <p>¡Agrégalo al carrito y empieza hoy!</p>
+        </div>
+    </div>
+</section>
+
+<section class="extra-section" style="background: #fff;">
+    <h2>De la Caja a tu Mesa 🥗</h2>
+    <div class="timeline">
+        <div class="time-step"><span>📦</span><h4>Día 1</h4><p>Recibes tu Kit Terranov4 listo para armar.</p></div>
+        <div class="time-step"><span>🌱</span><h4>Día 7</h4><p>¡Primeros brotes! La vida comienza a asomar.</p></div>
+        <div class="time-step" style="border:none;"><span>✂️</span><h4>Día 30</h4><p>Primera cosecha orgánica en tu hogar.</p></div>
+    </div>
+</section>
+
+<section class="impact-badge">
+    <span class="num-impacto" id="contador-bolsas">0</span>
+    <p>Bolsas de plástico evitadas por nuestra comunidad este mes</p>
+</section>
+
+<script>
+    // LÓGICA DEL QUIZ
+    function responderQuiz(respuesta) {
+        const container = document.getElementById('pregunta-container');
+        const resultado = document.getElementById('resultado-quiz');
+        const plan = document.getElementById('plan-recomendado');
+        
+        container.style.display = 'none';
+        resultado.style.display = 'block';
+        
+        if(respuesta === 'mucho') {
+            plan.innerText = "Plan Bosque 🌳";
+        } else {
+            plan.innerText = "Plan Raíz o Semilla 🌱";
+        }
+    }
+
+    // LÓGICA CONTADOR ECOLÓGICO (Animación de números)
+    (function() {
+        let count = 0;
+        const target = 1250; // Meta de bolsas
+        const el = document.getElementById('contador-bolsas');
+        
+        const updateCount = () => {
+            const speed = target / 100;
+            if (count < target) {
+                count += Math.ceil(speed);
+                el.innerText = count.toLocaleString();
+                setTimeout(updateCount, 30);
+            } else {
+                el.innerText = target.toLocaleString();
+            }
+        };
+        
+        // Iniciar cuando el usuario haga scroll hasta aquí
+        const observer = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) updateCount();
+        });
+        observer.observe(el);
+    })();
+</script>
+
+      <!-- ======================================================
+         PLANTAS CRONOLOGICAS
+    ====================================================== -->
+<section class="crecimiento-section" style="padding: 60px 20px; text-align: center; background: white;">
+    <h2 style="color: #2e7d32;">⏳ Simula tu cosecha</h2>
+    <p style="color: #666; margin-bottom: 30px;">Desliza para ver cómo evoluciona tu kit con el paso de las semanas.</p>
+
+    <div class="contenedor-simulador">
+        <div class="planta-box">
+            <div id="planta-visual" class="planta-emoji">🌱</div>
+            <div id="badge-semana" class="badge-semana">Semana 0</div>
+        </div>
+
+        <div class="control-slider">
+            <input type="range" id="tiempo-slider" min="0" max="12" value="0" step="1">
+            <div class="labels-slider">
+                <span>Siembra</span>
+                <span>Mes 1</span>
+                <span>Mes 2</span>
+                <span>Cosecha</span>
+            </div>
+        </div>
+
+        <div class="info-crecimiento">
+            <h4 id="crecimiento-titulo">Preparando la tierra</h4>
+            <p id="crecimiento-texto">Todo comienza con la hidratación del sustrato y la siembra de tus semillas.</p>
+        </div>
+    </div>
+</section>
+
+<style>
+    .contenedor-simulador {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 40px;
+        background: #f1f8e9;
+        border-radius: 30px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+    .planta-box {
+        height: 200px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        margin-bottom: 30px;
+    }
+    .planta-emoji {
+        font-size: 5rem;
+        transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    .badge-semana {
+        margin-top: 15px;
+        background: #21a37a;
+        color: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-weight: bold;
+    }
+    .control-slider {
+        margin: 40px 0;
+    }
+    #tiempo-slider {
+        width: 100%;
+        cursor: pointer;
+        accent-color: #21a37a;
+    }
+    .labels-slider {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 10px;
+        font-size: 0.8rem;
+        color: #888;
+    }
+    .info-crecimiento {
+        background: white;
+        padding: 20px;
+        border-radius: 15px;
+        min-height: 100px;
+    }
+    .info-crecimiento h4 { color: #2e7d32; margin-top: 0; }
+</style>
+
+<script>
+    (function() {
+        const slider = document.getElementById('tiempo-slider');
+        const planta = document.getElementById('planta-visual');
+        const badge = document.getElementById('badge-semana');
+        const titulo = document.getElementById('crecimiento-titulo');
+        const texto = document.getElementById('crecimiento-texto');
+
+        const hitos = [
+            { sem: 0, icon: '🫘', t: "Siembra", d: "Colocas las semillas a 1cm de profundidad. ¡El viaje comienza!" },
+            { sem: 1, icon: '🌱', t: "Germinación", d: "Aparecen los primeros brotes. ¡Ya hay vida en tu maceta!" },
+            { sem: 2, icon: '🌿', t: "Primeras Hojas", d: "La planta desarrolla hojas verdaderas para empezar la fotosíntesis." },
+            { sem: 4, icon: '🪴', t: "Fortalecimiento", d: "El tallo se vuelve más grueso y las raíces colonizan el espacio." },
+            { sem: 6, icon: '🍃', t: "Expansión", d: "Tu planta está en su etapa de mayor crecimiento vegetativo." },
+            { sem: 8, icon: '🌼', t: "Floración", d: "Si es un kit de frutos, verás las primeras flores. ¡No las arranques!" },
+            { sem: 10, icon: '🍅', t: "Maduración", d: "Los frutos o aromáticas están acumulando sus aceites y sabores." },
+            { sem: 12, icon: '🥗', t: "¡Cosecha!", d: "¡Felicidades! Disfruta de alimentos 100% orgánicos cultivados por ti." }
+        ];
+
+        slider.addEventListener('input', (e) => {
+            const val = parseInt(e.target.value);
+            badge.innerText = `Semana ${val}`;
+
+            // Buscar el hito más cercano sin pasarse
+            const hito = hitos.filter(h => h.sem <= val).pop();
+
+            if (hito) {
+                planta.innerText = hito.icon;
+                titulo.innerText = hito.t;
+                texto.innerText = hito.d;
+                
+                // Efecto de crecimiento visual (escala)
+                const escala = 1 + (val * 0.05);
+                planta.style.transform = `scale(${escala})`;
+            }
+        });
+    })();
+</script>
+
+
+       <!-- ======================================================
+         Black Jack
+    ====================================================== -->
+<section class="game-section">
+    <div class="game-card">
+        <div class="game-header">
+            <h3>🌿 Reto Cosecha 21 🌿</h3>
+            <p>Suma 21 con tus hojas sin pasarte. ¡Gana 4 veces seguidas para un 10% OFF!</p>
+            <div class="racha-container">Racha actual: <span id="racha-contador">0</span>/4 🔥</div>
+        </div>
+
+        <div class="game-board">
+            <div class="deck-zone">
+                <h4>La Naturaleza (Dealer)</h4>
+                <div id="dealer-cards" class="cards-container"></div>
+                <p class="score">Suma: <span id="dealer-score">0</span></p>
+            </div>
+
+            <div class="deck-zone">
+                <h4>Tu Huerto (Jugador)</h4>
+                <div id="player-cards" class="cards-container"></div>
+                <p class="score">Suma: <span id="player-score">0</span></p>
+            </div>
+        </div>
+
+        <div class="game-controls">
+            <button id="hit-btn" class="btn-game">🍃 Pedir Hoja</button>
+            <button id="stand-btn" class="btn-game btn-stand">🛑 Plantarse</button>
+            <button id="deal-btn" class="btn-game btn-deal">🌱 Nueva Partida</button>
+        </div>
+
+        <div id="game-status" class="game-status"></div>
+
+        <div id="game-reward" class="game-reward" style="display:none;">
+            🎉 ¡COSECHA MAESTRA! 🎉<br>
+            Usa el código en WhatsApp: <span class="code-badge">NATURA21</span>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* 1. Estilos Base de la Sección y Tarjeta */
+    .game-section { padding: 60px 20px; background: #f1f8e9; text-align: center; font-family: sans-serif; }
+    .game-card { background: white; max-width: 600px; margin: 0 auto; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); border: 2px solid #2e7d32; }
+    
+    .game-header h3 { color: #2e7d32; margin-bottom: 5px; }
+    .racha-container { background: #dcedc8; padding: 5px 15px; border-radius: 20px; display: inline-block; margin-top: 10px; font-weight: bold; }
+
+    /* 2. Estilos del Tablero y Cartas */
+    .game-board { display: flex; justify-content: space-around; margin: 30px 0; gap: 20px; flex-wrap: wrap; }
+    .deck-zone { flex: 1; min-width: 250px; background: #fafafa; padding: 15px; border-radius: 10px; border: 1px solid #e0e0e0; }
+    .cards-container { display: flex; justify-content: center; gap: 10px; min-height: 80px; margin: 15px 0; }
+    
+    .card { background: #fff; border: 2px solid #a5d6a7; border-radius: 10px; width: 50px; height: 70px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold; box-shadow: 0 4px 6px rgba(0,0,0,0.1); animation: popIn 0.3s ease; }
+    .card.hidden { background: #a5d6a7; color: #a5d6a7; border-color: #81c784; }
+
+    .score { font-size: 0.9rem; color: #666; }
+
+    /* 3. Botones y Controles */
+    .game-controls { display: flex; justify-content: center; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+    .btn-game { border: none; padding: 12px 24px; border-radius: 50px; cursor: pointer; font-weight: bold; transition: all 0.2s; }
+    
+    .btn-deal { background: #2e7d32; color: white; width: 100%; margin-bottom: 10px; }
+    .btn-deal:hover { background: #1b5e20; }
+    
+    #hit-btn { background: #8bc34a; color: white; display: none; }
+    #hit-btn:hover { background: #7cb342; }
+    
+    #stand-btn { background: #b0bec5; color: #333; display: none; }
+    #stand-btn:hover { background: #90a4ae; }
+
+    /* 4. Estados y Recompensas */
+    .game-status { font-size: 1.2rem; font-weight: bold; margin-top: 15px; min-height: 25px; }
+    .game-reward { margin-top: 25px; padding: 20px; background: #dcedc8; border-radius: 10px; color: #1b5e20; font-weight: bold; border: 2px dashed #2e7d32; }
+    .code-badge { background: white; padding: 3px 10px; border-radius: 5px; font-size: 1.1rem; }
+
+    /* Animaciones */
+    @keyframes popIn { 0% { transform: scale(0); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+</style>
+
+<script>
+    (function() {
+        // --- Configuración y Lógica del Juego ---
+        const suits = ['🌿', '🌱', '🍃', '🍀'];
+        const values = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
+        let deck = [];
+        let playerCards = [], dealerCards = [];
+        let playerScore = 0, dealerScore = 0;
+        let racha = parseInt(localStorage.getItem('racha21')) || 0;
+        let gameOver = true;
+
+        // --- Elementos del DOM ---
+        const dCardsEl = document.getElementById('dealer-cards'), pCardsEl = document.getElementById('player-cards');
+        const dScoreEl = document.getElementById('dealer-score'), pScoreEl = document.getElementById('player-score');
+        const rachaEl = document.getElementById('racha-contador'), statusEl = document.getElementById('game-status');
+        const rewardEl = document.getElementById('game-reward'), dealBtn = document.getElementById('deal-btn');
+        const hitBtn = document.getElementById('hit-btn'), standBtn = document.getElementById('stand-btn');
+
+        // --- Funciones Principales ---
+        function createDeck() {
+            deck = [];
+            for (let suit of suits) {
+                for (let value of values) {
+                    deck.push({ suit, value });
+                }
+            }
+            // Barajar
+            for (let i = deck.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [deck[i], deck[j]] = [deck[j], deck[i]];
+            }
+        }
+
+        function getCardValue(card) {
+            if (['J', 'Q', 'K'].includes(card.value)) return 10;
+            if (card.value === 'A') return 11;
+            return parseInt(card.value);
+        }
+
+        function calculateScore(cards) {
+            let score = 0, aces = 0;
+            for (let card of cards) {
+                score += getCardValue(card);
+                if (card.value === 'A') aces++;
+            }
+            while (score > 21 && aces > 0) {
+                score -= 10;
+                aces--;
+            }
+            return score;
+        }
+
+        function renderCard(card, container, isHidden = false) {
+            const cardEl = document.createElement('div');
+            cardEl.className = isHidden ? 'card hidden' : 'card';
+            cardEl.innerHTML = isHidden ? '?' : `${card.value}<br><span style="font-size:0.8rem">${card.suit}</span>`;
+            container.appendChild(cardEl);
+        }
+
+        function updateUI() {
+            pCardsEl.innerHTML = ''; dCardsEl.innerHTML = '';
+            playerCards.forEach(card => renderCard(card, pCardsEl));
+            
+            if (!gameOver && dealerCards.length > 0) {
+                renderCard(dealerCards[0], dCardsEl);
+                renderCard({}, dCardsEl, true); // Carta oculta
+                dScoreEl.innerText = getCardValue(dealerCards[0]);
+            } else {
+                dealerCards.forEach(card => renderCard(card, dCardsEl));
+                dScoreEl.innerText = dealerScore;
+            }
+
+            pScoreEl.innerText = playerScore;
+            rachaEl.innerText = racha;
+        }
+
+        function endGame(message, playerWon) {
+            gameOver = true;
+            statusEl.innerText = message;
+            statusEl.style.color = playerWon ? '#2e7d32' : '#d32f2f';
+            
+            if (playerWon) {
+                racha++;
+                if (racha >= 4) {
+                    rewardEl.style.display = 'block';
+                    racha = 4; // Topar racha
+                }
+            } else {
+                racha = 0; // Reiniciar racha si pierde o empata
+                rewardEl.style.display = 'none';
+            }
+            
+            localStorage.setItem('racha21', racha);
+            hitBtn.style.display = 'none'; standBtn.style.display = 'none';
+            dealBtn.style.display = 'block'; dealBtn.innerText = '🌱 Jugar de Nuevo';
+            updateUI();
+        }
+
+        // --- Eventos ---
+        dealBtn.addEventListener('click', () => {
+            createDeck();
+            playerCards = [deck.pop(), deck.pop()];
+            dealerCards = [deck.pop(), deck.pop()];
+            playerScore = calculateScore(playerCards);
+            dealerScore = calculateScore(dealerCards);
+            gameOver = false;
+            statusEl.innerText = '¿Pides hoja o te plantas?'; statusEl.style.color = '#333';
+            dealBtn.style.display = 'none'; hitBtn.style.display = 'inline-block'; standBtn.style.display = 'inline-block';
+            updateUI();
+            if (playerScore === 21) endGame("¡Cosecha Perfecta! (Blackjack) 🌱", true);
+        });
+
+        hitBtn.addEventListener('click', () => {
+            if (gameOver) return;
+            playerCards.push(deck.pop());
+            playerScore = calculateScore(playerCards);
+            updateUI();
+            if (playerScore > 21) endGame("Te pasaste de abono... (Bust) 🍂", false);
+            else if (playerScore === 21) standBtn.click(); // Plantarse automáticamente
+        });
+
+        standBtn.addEventListener('click', () => {
+            if (gameOver) return;
+            // Turno del Dealer
+            while (dealerScore < 17) {
+                dealerCards.push(deck.pop());
+                dealerScore = calculateScore(dealerCards);
+            }
+            updateUI();
+            if (dealerScore > 21) endGame("¡La Naturaleza se pasó! Ganas tú 🌱", true);
+            else if (dealerScore > playerScore) endGame("La Naturaleza gana esta vez... 🦊", false);
+            else if (dealerScore < playerScore) endGame("¡Gran Cosecha! Ganas tú 🏆", true);
+            else endGame("Empate... El huerto descansa ⚖️", false);
+        });
+
+        // Carga inicial de racha
+        rachaEl.innerText = racha;
+    })();
+</script>
+
+       <!-- ======================================================
+         RESEÑAS
+    ====================================================== -->
+<style>
+    /* Estilos integrados para asegurar que carguen */
+    .reviews-section {
+        padding: 60px 20px;
+        text-align: center;
+        background: #f9f9f9;
+    }
+    .reviews-container {
+        position: relative;
+        max-width: 600px;
+        margin: 0 auto;
+        height: 200px;
+        overflow: hidden;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .review {
+        position: absolute;
+        width: 100%;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateX(50px);
+        transition: all 0.6s ease;
+    }
+    .review.active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateX(0);
+        z-index: 2;
+    }
+    .review.exit {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    .review p { font-style: italic; margin-bottom: 10px; }
+    .review span { font-weight: bold; color: #2e7d32; }
+</style>
+
+<section class="reviews-section">
+    <h2>💬 Lo que dicen nuestros clientes</h2>
+    <div class="reviews-container" id="ruleta-manual">
+        <div class="review active"><p>"Increíble experiencia, ahora cultivo en mi apartamento 🌱"</p><span>- Laura M.</span></div>
+        <div class="review"><p>"Muy fácil de usar, todo llegó listo para instalar."</p><span>- Carlos R.</span></div>
+        <div class="review"><p>"Me encanta la idea ecológica, súper recomendado."</p><span>- Daniela P.</span></div>
+        <div class="review"><p>"Nunca pensé que podría tener una huerta en casa."</p><span>- Andrés G.</span></div>
+        <div class="review"><p>"Producto de excelente calidad 🌿"</p><span>- María L.</span></div>
+        <div class="review"><p>"Muy bonito y funcional, vale totalmente la pena."</p><span>- Juan C.</span></div>
+        <div class="review"><p>"Llegó rápido y en perfecto estado."</p><span>- Sofía T.</span></div>
+        <div class="review"><p>"Ideal para espacios pequeños."</p><span>- Felipe D.</span></div>
+        <div class="review"><p>"Una idea innovadora y sostenible."</p><span>- Camila S.</span></div>
+        <div class="review"><p>"Me motivó a cuidar más el medio ambiente 🌎"</p><span>- Diego V.</span></div>
+    </div>
+</section>
+
+<script>
+    // Este script se ejecuta apenas termina de leer el HTML de arriba
+    (function() {
+        const contenedor = document.getElementById('ruleta-manual');
+        const resenas = contenedor.querySelectorAll('.review');
+        let index = 0;
+
+        function moverSiguiente() {
+            // Quitar actual
+            resenas[index].classList.remove('active');
+            resenas[index].classList.add('exit');
+            const previo = resenas[index];
+
+            // Siguiente index
+            index = (index + 1) % resenas.length;
+
+            // Poner nueva
+            resenas[index].classList.remove('exit');
+            resenas[index].classList.add('active');
+
+            setTimeout(() => previo.classList.remove('exit'), 600);
+        }
+
+        // Cambio automático cada 4 segundos
+        let auto = setInterval(moverSiguiente, 4000);
+
+        // Cambio al hacer CLICK
+        contenedor.addEventListener('click', () => {
+            clearInterval(auto); // Detener el reloj para que no salte doble
+            moverSiguiente();
+            auto = setInterval(moverSiguiente, 4000); // Reiniciar reloj
+        });
+    })();
+</script>
+
+
+    <!-- ======================================================
+         ESTO HACE QUE EL CURSOR TENGA EFECTOS
+    ====================================================== -->
+<style>
+    /* Estilos de las hojitas */
+    .hoja-particula {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 15px;
+        height: 15px;
+        pointer-events: none; /* No interfieren con los clics */
+        z-index: 9999;
+        font-size: 14px;
+        user-select: none;
+        animation: caerHoja 2s linear forwards;
+    }
+
+    @keyframes caerHoja {
+        0% {
+            transform: translate(0, 0) rotate(0deg);
+            opacity: 1;
+        }
+        100% {
+            /* Caen hacia abajo y se mueven un poco a los lados */
+            transform: translate(var(--mov-x), 100px) rotate(360deg);
+            opacity: 0;
+        }
+    }
+</style>
+
+<script>
+    (function() {
+        const emojisHojas = ['🌿', '🌱', '🍃', '🍀'];
+        let ultimoX = 0;
+        let ultimoY = 0;
+        
+        // Solo crea una hoja si el mouse se ha movido al menos 15 pixeles
+        // Esto evita que se creen MILES de hojas y se trabe la PC
+        document.addEventListener('mousemove', (e) => {
+            const distancia = Math.hypot(e.clientX - ultimoX, e.clientY - ultimoY);
+            
+            if (distancia > 15) {
+                crearHoja(e.clientX, e.clientY);
+                ultimoX = e.clientX;
+                ultimoY = e.clientY;
+            }
+        });
+
+        function crearHoja(x, y) {
+            const hoja = document.createElement('div');
+            hoja.className = 'hoja-particula';
+            
+            // Elegir una hoja al azar
+            hoja.innerText = emojisHojas[Math.floor(Math.random() * emojisHojas.length)];
+            
+            // Posición inicial del mouse
+            hoja.style.left = x + 'px';
+            hoja.style.top = y + 'px';
+            
+            // Variación aleatoria para que cada hoja caiga distinto
+            const movimientoX = (Math.random() - 0.5) * 100; // Se mueve entre -50px y 50px
+            hoja.style.setProperty('--mov-x', `${movimientoX}px`);
+
+            document.body.appendChild(hoja);
+
+            // Eliminar la hoja después de que termine la animación para no llenar la RAM
+            setTimeout(() => {
+                hoja.remove();
+            }, 2000);
+        }
+    })();
+</script>
+
+
+
+
+
+    <!-- ======================================================
+         FOOTER
+    ====================================================== -->
+    <footer class="footer">
+        <p>© 2026 Terranov4 - Todos los derechos reservados</p>
+
+        <div class="footer-links">
+            <a href="#">Políticas</a>
+            <a href="#">Términos</a>
+            <a href="#">Soporte</a>
+        </div>
+    </footer>
+
+    <!-- ======================================================
+         JS PRINCIPAL
+    ====================================================== -->
+    <script src="Pagina_Web.js" defer></script>
+
+</body>
+</html>
+
+
+
